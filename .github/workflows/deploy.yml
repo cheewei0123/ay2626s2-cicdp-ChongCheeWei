@@ -101,7 +101,7 @@ jobs:
 
       # OIDC: AWS checks the token and gives this job short-lived credentials for the
       # splitlah-github-deploy role. No AWS keys are stored anywhere.
-      - uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+      - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
         with:
           role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE_ARN }}
           aws-region: ap-southeast-1
